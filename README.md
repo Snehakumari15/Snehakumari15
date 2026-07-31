@@ -1,6 +1,8 @@
-<h1 align="center">Hi there, I'm Sneha Kumari 👋</h1>
+<div align="center">
 
-<h3 align="center">💻 Computer Science Student | Aspiring Software Developer</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Sneha+Kumari+%F0%9F%91%8B;Computer+Science+Student;Aspiring+Software+Developer;I+love+building+things+for+the+web+%F0%9F%8C%90" alt="Typing SVG" />
+
+</div>
 
 <p align="center">
   🌱 Passionate about learning new technologies and sharpening my problem-solving skills <br/>
@@ -9,11 +11,15 @@
   📫 Let's connect and build something great together!
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Snehakumari15&label=Profile%20Views&color=c084fc&style=flat" alt="Profile Views"/>
+</p>
+
 <br/>
 
 ## 🌐 Connect with Me
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/sneha-15s05" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -29,8 +35,8 @@
 
 ## 💻 Tech Stack
 
-**Languages**
-<p align="left">
+<p align="center"><b>Languages</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -38,8 +44,8 @@
   <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
 </p>
 
-**Frontend**
-<p align="left">
+<p align="center"><b>Frontend</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
@@ -48,45 +54,40 @@
   <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
 </p>
 
-**Backend & Database**
-<p align="left">
+<p align="center"><b>Backend & Database</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
 </p>
 
-**Cloud & DevOps**
-<p align="left">
+<p align="center"><b>Cloud & DevOps</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/>
   <img src="https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white"/>
   <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 </p>
 
-**Tools**
-<p align="left">
+<p align="center"><b>Tools</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Snehakumari15&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snehakumari15&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" height="165"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Snehakumari15&theme=radical&hide_border=false" alt="GitHub Streak"/>
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Snehakumari15&theme=react-dark&hide_border=false" alt="Contribution Graph" width="90%"/>
+
+</div>
 
 <br/>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Snehakumari15&icon=0&color=0" alt="Visitor Count"/>
+  <i>✨ Thanks for stopping by — always open to interesting conversations, collabs, and new opportunities! ✨</i>
 </p>
-
-<p align="center"><i>Thanks for visiting my profile! ✨</i></p>
